@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix India – Watch TV Shows Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <nav class="navbar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" class="logo">
+        <button class="signin-btn">Sign In</button>
+    </nav>
+
+    <div class="header-content">
+        <h1>Unlimited movies, TV shows and more.</h1>
+        <h2>Watch anywhere. Cancel anytime.</h2>
+        <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+        <div class="email-box">
+            <input type="email" id="email" placeholder="Email address">
+            <button onclick="getStarted()">Get Started ></button>
+        </div>
+        <p id="email-msg"></p>
+    </div>
+</header>
+
+<!-- FEATURES -->
+<section class="features">
+    <div class="row">
+        <div class="text-col">
+            <h2>Enjoy on your TV</h2>
+            <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV and more.</p>
+        </div>
+        <div class="img-col">
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png">
+        </div>
+    </div>
+
+    <div class="row reverse">
+        <div class="img-col">
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg">
+        </div>
+        <div class="text-col">
+            <h2>Download your shows to watch offline</h2>
+            <p>Save your favorites easily and always have something to watch.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-box" onclick="toggleFAQ(this)">
+        <h3>What is Netflix?</h3>
+        <p>Netflix is a streaming service offering movies, TV shows and more.</p>
+    </div>
+
+    <div class="faq-box" onclick="toggleFAQ(this)">
+        <h3>How much does Netflix cost?</h3>
+        <p>Watch Netflix on your smartphone, tablet, Smart TV for a fixed monthly fee.</p>
+    </div>
+</section>
+
+<footer>
+    <p>Netflix India Clone | Educational Purpose</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
